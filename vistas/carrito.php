@@ -1,6 +1,6 @@
 <?php
 // vistas/carrito.php
-// Carrito del estudiante: lista los cursos elegidos y permite confirmar el pedido.
+// Carrito del estudiante: lista los cursos elegidos y permite confirmar el pedido correspondiente.
 
 session_start();
 require_once '../php/conexion.php';
