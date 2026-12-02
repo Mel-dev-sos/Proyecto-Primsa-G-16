@@ -12,6 +12,7 @@ if (!isset($_SESSION['usuario_id'])) {
 }
 
 
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $accion = $_POST['accion'] ?? '';
     
